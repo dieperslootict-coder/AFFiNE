@@ -1,0 +1,10 @@
+{
+  "desiredContentHash": "f21e42a84df6ecd1fffe7c4278d176b93aed3105f9d815129599fbfbbc3672ed",
+  "docsUrl": "https://testmega480181309.docs.buildwithfern.com",
+  "starter": {
+    "repoOwner": "fern-api",
+    "repoName": "docs-starter-internal",
+    "commitSha": "572bf89d934c52de747c1fad185136827eeb0ce7",
+    "label": "2026-11-19-layout3-centered-tabs"
+  }
+}
